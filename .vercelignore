@@ -1,0 +1,5 @@
+# Large sample file that the app does not load at runtime
+public/assets/aistudio/*.pdf
+node_modules
+.data
+.env*
